@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold"><![CDATA[{}]]></component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="817d988a-9b53-4b6a-a323-423523f89024" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000002934357608" />
+      <entry key="S2" value="1.0373652004439233" />
+      <entry key="S5" value="1.6619753524986494" />
+      <entry key="S10" value="3.1326254371935627" />
+      <entry key="S30" value="6.443899159836735" />
+      <entry key="S60" value="8.764296176698682" />
+      <entry key="M2" value="11.637616215349915" />
+      <entry key="M5" value="16.81018099214986" />
+      <entry key="M10" value="25.67490462299163" />
+      <entry key="M15" value="36.43390273018331" />
+      <entry key="M30" value="67.40544063578952" />
+      <entry key="H1" value="104.53627237641541" />
+      <entry key="H2" value="134.61773437023624" />
+      <entry key="H4" value="153.97577232959344" />
+      <entry key="D1" value="172.87806477030662" />
+      <entry key="W1" value="176.4037541997066" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="5.11685232469126E-196" />
+      <entry key="S2" value="2.283790055223898E-49" />
+      <entry key="S5" value="6.378322126920902E-20" />
+      <entry key="S10" value="4.3318225869533655E-10" />
+      <entry key="S30" value="0.0015705131295236999" />
+      <entry key="S60" value="0.06865022063402186" />
+      <entry key="M2" value="0.4664784514661748" />
+      <entry key="M5" value="2.0514379620069927" />
+      <entry key="M10" value="5.236927522092416" />
+      <entry key="M15" value="8.603880769693554" />
+      <entry key="M30" value="17.072169191839627" />
+      <entry key="H1" value="26.44808332435376" />
+      <entry key="H2" value="33.807920197497495" />
+      <entry key="H4" value="38.48258739710626" />
+      <entry key="D1" value="43.015062952944454" />
+      <entry key="W1" value="43.85759574360205" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.027969533466499132" />
+      <entry key="MS500" value="0.4890317923362553" />
+      <entry key="S2" value="0.8622705221720122" />
+      <entry key="S5" value="1.5176103840189674" />
+      <entry key="S10" value="2.973348356550682" />
+      <entry key="S30" value="6.327409366481042" />
+      <entry key="S60" value="8.754625299581283" />
+      <entry key="M2" value="12.052830675493679" />
+      <entry key="M5" value="18.83084656457004" />
+      <entry key="M10" value="30.887130539406403" />
+      <entry key="M15" value="45.013730980176994" />
+      <entry key="M30" value="84.45431056199727" />
+      <entry key="H1" value="130.96571527425652" />
+      <entry key="H2" value="168.41344424044598" />
+      <entry key="H4" value="192.4513145016055" />
+      <entry key="D1" value="215.89179947705216" />
+      <entry key="W1" value="220.26115607440445" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3O16PvXqMph9WfY69vqRgKprq7u" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.p10_greatest_factor_while.executor": "Run",
+    "Application.p11_multiples.executor": "Run",
+    "Application.p12_power.executor": "Run",
+    "Application.p13_multiples_while.executor": "Run",
+    "Application.p14_power_while.executor": "Run",
+    "Application.p4_fizzbuzz.executor": "Run",
+    "Application.p5_fizzbuzz_while.executor": "Run",
+    "Application.p6_age_heights.executor": "Run",
+    "Application.p7_factors.executor": "Run",
+    "Application.p8_factors_while.executor": "Run",
+    "Application.p9_greatest_factor.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "D:/Capgemini/Bridglabz-Training-Online/Assignment_problems/Level2/src/Main.java"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.p14_power_while">
+    <configuration name="p10_greatest_factor_while" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="p10_greatest_factor_while" />
+      <module name="Level2" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="p11_multiples" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="p11_multiples" />
+      <module name="Level2" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="p12_power" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="p12_power" />
+      <module name="Level2" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="p13_multiples_while" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="p13_multiples_while" />
+      <module name="Level2" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="p14_power_while" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="p14_power_while" />
+      <module name="Level2" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.p14_power_while" />
+        <item itemvalue="Application.p13_multiples_while" />
+        <item itemvalue="Application.p12_power" />
+        <item itemvalue="Application.p11_multiples" />
+        <item itemvalue="Application.p10_greatest_factor_while" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="817d988a-9b53-4b6a-a323-423523f89024" name="Changes" comment="" />
+      <created>1798298708188</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798298708188</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/p4_fizzbuzz.java</url>
+          <line>2</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/p4_fizzbuzz.java</url>
+          <line>3</line>
+          <properties class="p4_fizzbuzz" method="main">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/p8_factors_while.java</url>
+          <line>4</line>
+          <properties class="p8_factors_while" method="main">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/p10_greatest_factor_while.java</url>
+          <line>3</line>
+          <properties class="p10_greatest_factor_while" method="main">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

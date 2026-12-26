@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class p14_power_while {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter no.=");
+        int no=sc.nextInt();
+        System.out.println("Enter power=");
+        int pow=sc.nextInt();
+        int result=1;
+        int i=1;
+
+        while(i<=pow)
+        {
+            result=result*no;
+            i++;
+        }
+        System.out.println("Result="+result);
+    }
+}
