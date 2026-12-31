@@ -1,0 +1,32 @@
+Q1. What is the difference between private, protected, public, and default access
+modifiers in Java? Explain their accessibility within the same class, the same package, and
+different packages.
+->
+Access Modifiers define visibility and accessibility of variables,methods,constructors,and classes.
+
+Java has four access modifiers
+1.Public
+2.Default
+3.Protected
+4.Private
+
+Private-> 
+1.Accessible only within same class.
+2.We cannot access outside class.
+Example:private int age=20;
+
+Default->
+1.When no any access modifier is specified ,it is called default.
+2. Those data members are only accessible within same package.
+Example: int age=20;
+
+Protected->
+1.Accessible within same package.
+2. Also accessible in subclasses of different packages.
+Example:protected int age=20;
+
+Public->
+1.Those data members are accessible anywhere publicly.
+Example:public int age=20;
+
+

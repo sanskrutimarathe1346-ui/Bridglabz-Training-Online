@@ -1,0 +1,30 @@
+Q4. Explain the difference between StackOverflowError and OutOfMemoryError in Java.
+->
+StackOverflowError 
+> Occurs when stack becomes full.
+>Usually happens due to infinite loop or deep method call.
+>Each method call uses stack memory
+
+static void display()
+{
+display();
+}
+public static void main(String[] args) 
+{
+        display();
+}
+
+Method calls itself causing StackOverflowError .
+
+OutOfMemoryError 
+>Occurs when JVM cannot allocate meomery to the object.
+>Usually happens when heap memory is exhausted.
+>Can occur when too many objects are created.
+
+ArrayList<int[]> list = new ArrayList<>();
+
+while (true) 
+{
+list.add(new int[1000000]);
+}
+This continuously creates large arrays,eventually exhausting available heap memory.

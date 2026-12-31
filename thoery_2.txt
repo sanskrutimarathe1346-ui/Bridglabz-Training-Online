@@ -1,0 +1,42 @@
+Explain exception handling in Java. How do try, catch, finally, throw, and throws
+work?
+->
+Exception handling in Java is mechanism used to handle runtime errors so that normal flow of program execution should not break.
+
+1.try
+>Contains code that may generate an exception.
+>Must be followed by atleast one catch or finally block.
+
+2.catch
+>Handles exeption generated inside try block.
+>Prevent unexpected termination of program.
+
+3.finally
+>Executes after try/catch ,whether exception occurs or not.
+
+4.throw
+>Used to throw the exception explicitly.
+
+5.throws
+>Used in method declaration.
+>Indicates that method may cause possible exception.
+>can declare multiple exception types.
+
+Example: void readfile() throws IOException
+
+Example:
+try
+{
+int a=10;
+int b=0;
+
+int result=a/b;
+}
+catch(ArithmeticException e)
+{
+System.out.println("Cannot divide by zero");
+}
+finally
+{
+System.out.println("Finally block executed");
+}

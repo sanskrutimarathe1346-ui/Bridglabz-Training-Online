@@ -1,0 +1,76 @@
+Q3. Explain the concept of multiple inheritance.
+● Why does Java not support multiple inheritance through classes?
+● Explain the Diamond Problem with a suitable example.
+● How can multiple inheritance be achieved in Java?
+->
+Multiple inheritance means class acquires properties of more than one parent class.
+
+For example:
+Class A is camera.
+Class B is music.
+Class C inherits features of both A & B.
+
+Java does not support multiple inheritance through classes
+ because it can create ambiguity it creates confusion when 
+classes have methods with same name and signature.
+
+Diamond Problem:
+The Diamond Problem occurs when a child class inherits the 
+same method from two parent classes that have a common parent.
+
+class A {
+void display() {
+System.out.println("Class A");
+}
+}
+
+class B extends A {
+}
+
+class C extends A {
+}
+
+class D extends B, C {
+}
+
+
+Class D receives the display() method through both B and C.
+
+If B and C provide different implementations, 
+Java would have to decide which implementation D should use. 
+This creates ambiguity.
+
+How can multiple inheritance be achieved in Java?
+Java achieves multiple inheritance through interfaces.
+
+A class can implement multiple interfaces.
+
+Example:
+
+interface A {
+ void show();
+}
+
+interface B {
+void display();
+}
+
+class C implements A, B {
+public void show() {
+System.out.println("Interface A");
+}
+
+public void display() {
+System.out.println("Interface B");
+}
+}
+
+public class Main {
+public static void main(String[] args) {
+
+C obj = new C();
+
+obj.show();
+obj.display();
+    }
+}
